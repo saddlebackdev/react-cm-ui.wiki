@@ -12,7 +12,6 @@
     `npm run version`
 
 4. Push new release branch.
-5. TeamCity info. <=
 6. Run the prepublish script.
 
     `npm run prepublish`
