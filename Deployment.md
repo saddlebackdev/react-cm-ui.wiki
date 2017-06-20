@@ -1,3 +1,14 @@
+# Setup
+1. `git flow init`
+2. Which branch should be used for bringing forth production releases? `master`
+3. Which branch should be used for integration of the "next release"? `dev`
+4. How to name your supporting branch prefixes? 
+    Feature branches?: return¬
+    Release branches?: return¬
+    Hotfix branches?: return¬
+    Support branches?: return¬
+    Version tag prefix? [] return¬
+
 # Step-by-Step
 1. Checkout the dev branch.
 
