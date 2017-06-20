@@ -15,6 +15,6 @@
 5. TeamCity info. <=
 6. Run the prepublish script.
 
-    `npm run prepublish'
+    `npm run prepublish`
 
 7. 
