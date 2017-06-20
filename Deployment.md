@@ -20,7 +20,7 @@
 
 3. Run the version script.
 
-    `npm run version`
+    `npm run flow:version`
 
 4. Push new release branch.
 6. Run the prepublish script.
