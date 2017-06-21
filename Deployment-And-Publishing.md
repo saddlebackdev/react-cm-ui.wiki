@@ -28,7 +28,7 @@
 
 3. Run flow:prepublish script.
 
-    `npm flow:prepublish`
+    `npm run flow:prepublish`
 
 4. Run the publish script.
 
