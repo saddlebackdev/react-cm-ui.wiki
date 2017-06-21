@@ -14,10 +14,6 @@
 
     `git checkout dev`
 
-3. Bump the version number in package.json.
-
-    `npm version patch`
-
 5. Start a release by running.
 
     `npm run release:start`
