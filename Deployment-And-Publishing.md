@@ -14,22 +14,26 @@
 
     `git checkout dev`
 
-2. Start a release by running.
+3. Bump the version number in package.json.
+
+    `npm version patch`
+
+4. Push the dev branch.
+
+    `git push`
+
+5. Start a release by running.
 
     `git flow release start v[semantic-version-name]`
 
-3. Bump the version number in package.json.
-
-    `npm version [same-sematic-version-relase-name]`
-
-4. Push the release branch.
+6. Push the release branch.
 
     `git push --set-upstream origin release/v[branch-name]`
 
-3. Run flow:prepublish script.
+7. Run flow:prepublish script.
 
     `npm run flow:prepublish`
 
-4. Run the publish script.
+8. Run the publish script.
 
     `npm publish`
