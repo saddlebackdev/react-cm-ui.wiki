@@ -1,7 +1,7 @@
 # Setup
 1. `git flow init`
-2. Which branch should be used for bringing forth production releases? `dev`
-3. Which branch should be used for integration of the "next release"? `master`
+2. Which branch should be used for bringing forth production releases? `master`
+3. Which branch should be used for integration of the "next release"? `dev`
 4. How to name your supporting branch prefixes? 
     * Feature branches?: return¬
     * Release branches?: return¬
