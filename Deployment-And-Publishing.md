@@ -18,9 +18,13 @@
 
     `git flow release start v[semantic-version-name]`
 
-4. Bump the version number in package.json.
+3. Bump the version number in package.json.
 
     `npm version [same-sematic-version-relase-name]`
+
+4. Push the release branch.
+
+    `git push --set-upstream origin release/v[branch-name]`
 
 3. Run flow:prepublish script.
 
