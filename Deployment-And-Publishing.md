@@ -16,7 +16,7 @@
 
 5. Start a release by running.
 
-    `npm run release:start`
+    `VERSION=[sematic-version-name] npm run release:start`
 
 7. Finish the release by running.
 
