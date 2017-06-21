@@ -14,9 +14,9 @@
 
     `git checkout dev`
 
-2. Run flow:version script.
+2. Start a release by running.
 
-    `VERSION=[semantic-version-name] npm run flow:version`
+    `git flow release start v[semantic-version-name]`
 
 3. Run flow:prepublish script.
 
