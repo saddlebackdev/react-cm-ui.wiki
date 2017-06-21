@@ -16,7 +16,7 @@
 
 5. Start a release by running.
 
-    `VERSION=[sematic-version-name] npm run release:start`
+    `git flow release start v$[sematic-version-name]`
 
 7. Finish the release by running.
 
