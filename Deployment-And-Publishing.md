@@ -16,7 +16,7 @@
 
 2. Run flow:version script.
 
-    `VERSION=[semantic-version-name] npm flow:version`
+    `VERSION=[semantic-version-name] npm run flow:version`
 
 3. Run flow:prepublish script.
 
