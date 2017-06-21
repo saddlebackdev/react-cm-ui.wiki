@@ -16,9 +16,9 @@
 
 2. Start a release by running.
 
-    `git flow release start v$[sematic-version-name-here]`
+    `git flow release start $[sematic-version-name-here]`
 
-3. Bump the version manually in package.json. [https://docs.npmjs.com/cli/version](https://docs.npmjs.com/cli/version)
+3. Bump the version manually in package.json.
 
 4. Push the release branch.
 
