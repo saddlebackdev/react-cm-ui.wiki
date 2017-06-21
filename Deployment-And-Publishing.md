@@ -14,9 +14,13 @@
 
     `git checkout dev`
 
-5. Start a release by running.
+2. Start a release by running.
 
-    `git flow release start v$[sematic-version-name]`
+    `git flow release start v$[sematic-version-name-here]`
+
+3. Push the release branch.
+
+    `git push --set-upstream origin release/[branch-name-here]`
 
 7. Finish the release by running.
 
