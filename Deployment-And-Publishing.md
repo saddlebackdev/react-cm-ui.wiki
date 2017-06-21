@@ -26,13 +26,9 @@
 
     `npm run release:start`
 
-6. Push the release branch.
+7. Finish the release by running.
 
-    `git push --set-upstream origin release/v[branch-name]`
-
-7. Run flow:prepublish script.
-
-    `npm run flow:prepublish`
+    `npm run release:finish`
 
 8. Run the publish script.
 
