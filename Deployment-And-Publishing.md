@@ -24,7 +24,7 @@
 
 5. Start a release by running.
 
-    `git flow release start v[semantic-version-name]`
+    `git flow release start v$npm_package_version`
 
 6. Push the release branch.
 
