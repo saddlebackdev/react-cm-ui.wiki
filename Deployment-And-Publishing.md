@@ -39,3 +39,5 @@
 8. Run the publish script.
 
     `npm publish`
+
+    Compiles src into lib, publishes the new version to NPM, checks out master, pushes master, and then checks you back into dev.
