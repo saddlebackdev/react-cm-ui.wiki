@@ -14,20 +14,14 @@
 
     `git checkout dev`
 
-2. Bump the version. e.g. [https://docs.npmjs.com/cli/version](https://docs.npmjs.com/cli/version)
+2. Run flow:version script.
 
-    `npm version patch`
+    `npm flow:version`
 
-3. Run the version script.
+3. Run flow:prepublish script.
 
-    `npm run flow:version`
+    `npm flow:prepublish`
 
-4. Push new release branch.
+4. Run the publish script.
 
-    `git push --set-upstream origin release/[branch-name-here]`
-
-6. Run the prepublish script.
-
-    `npm run prepublish`
-
-7. 
+    `npm publish`
