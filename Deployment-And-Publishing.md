@@ -20,7 +20,7 @@
 
 3. Bump the version manually in package.json.
 
-4. Push the release branch.
+4. Add, Commit and Push the release branch.
 
     `git push --set-upstream origin release/[branch-name-here]`
 
