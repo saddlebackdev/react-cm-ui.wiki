@@ -18,6 +18,10 @@
 
     `git flow release start v$[sematic-version-name-here]`
 
+4. Bump the version in package.json.
+
+    `npm version [sematic-version-name-here]`
+
 3. Push the release branch.
 
     `git push --set-upstream origin release/[branch-name-here]`
