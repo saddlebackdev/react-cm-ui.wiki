@@ -18,10 +18,6 @@
 
     `npm version patch`
 
-4. Push the dev branch.
-
-    `git push`
-
 5. Start a release by running.
 
     `npm run release:start`
