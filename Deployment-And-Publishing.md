@@ -18,7 +18,7 @@
 
     `git flow release start $[sematic-version-name-here]`
 
-3. Bump the version in package.json.
+3. Bump the version in package.json. [https://docs.npmjs.com/cli/version](https://docs.npmjs.com/cli/version)
 
     `npm version [sematic-version-name-here]`
 
