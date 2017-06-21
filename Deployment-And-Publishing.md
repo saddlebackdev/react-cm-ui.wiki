@@ -16,7 +16,7 @@
 
 2. Start a release by running.
 
-    `git flow release start v$[sematic-version-name-here]`
+    `git flow release start $[sematic-version-name-here]`
 
 3. Bump the version in package.json.
 
