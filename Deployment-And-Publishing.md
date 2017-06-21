@@ -28,8 +28,16 @@
 
 5. Finish the release by running.
 
-    `npm run release:finish`
+    `git flow release finish [sematic-version-name-here]`
 
-6. Run the publish script.
+6. Push the dev branch.
+
+    `git push`
+
+7. Push the tags.
+
+    `git push --tags`
+
+8. Run the publish script.
 
     `npm publish`
