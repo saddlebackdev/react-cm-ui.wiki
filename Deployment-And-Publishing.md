@@ -34,8 +34,8 @@
 
 7. Push the tags.
 
-    `git push origin [sematic-version-name-here]` // pushes just single tag -- safest option **OR**<br />
-    `git push --tags` // pushes any and all tags -- works in a pinch but may have unintended consequences
+    `git push origin [sematic-version-name-here]` // pushes just single tag -- _BEST OPTION_ **OR**<br />
+    `git push --tags` // pushes _all_ tags -- works, but may have unintended consequences
 
 8. Run the publish script.
 
