@@ -18,11 +18,12 @@
 
     `git flow release start [sematic-version-name-here]`
 
-3. Bump the version manually in package.json.
+3. Bump the version manually in package.json and update the CHANGELOG.md.
 
-4. Add, Commit and Push the release branch.
+4. **OPTIONAL:** Add, Commit and Push the release branch.
 
-    `git push --set-upstream origin release/[branch-name-here]`
+    `git push --set-upstream origin release/[branch-name-here]` **OR** <br />
+    `git flow release publish [sematic-version-name-here]`
 
 5. Finish the release by running.
 
@@ -32,7 +33,7 @@
 
     `git push`
 
-7. Push the tags.
+7. Push the tag.
 
     `git push origin [sematic-version-name-here]` // pushes just single tag -- _BEST OPTION_ **OR**<br />
     `git push --tags` // pushes _all_ tags -- works, but may have unintended consequences
