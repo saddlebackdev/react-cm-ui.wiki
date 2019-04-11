@@ -18,7 +18,7 @@
 
     `git flow release start [sematic-version-name-here]`
 
-3. Bump the version manually in package.json and update the CHANGELOG.md.
+3. Bump the version manually in ./package.json and update the ./CHANGELOG.md.
 
 4. **OPTIONAL:** Add, Commit and Push the release branch.
 
