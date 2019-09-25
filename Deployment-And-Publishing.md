@@ -52,7 +52,7 @@ Example: the hotfix or release candidate is using React CM UI `6.1.0` but there 
 
 This is a somewhat odd procedure, and the existing git flow automation won't do the right thing, so here are the manual steps.
 
-1. Create a new hotfix branch from the tag of the version we wish to base things on.  Using our 6.1.0 example, do this:
+1. Create a new hotfix branch from the tag of the version we wish to base things on.  Using our example of hot-fixing a `6.1.1` from `6.1.0` when latest is say `6.2.0`, do this:
 
     `git checkout -b hotfix/6.1.1 6.1.0`
 
