@@ -1,5 +1,6 @@
 * [Setting up Git Flow](#Setup)
 * [Step-by-Step instructions for a regular release](#Step-by-Step)
+* [Instructions to hotfix/patch an earlier release](#step-by-step-to-hotfix-a-past-version)
 
 # Setup
 1. `git flow init`
