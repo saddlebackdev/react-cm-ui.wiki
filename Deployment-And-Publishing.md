@@ -50,9 +50,9 @@
 
 # Step-by-Step to "Hotfix" a past version
 
-Sometimes it is necessary to release a newer patch of an older version of React CM UI (e.g. to fix release or hotfix branch bugs in HC when a newer React CM version has been published than the one referenced by the HC client application in the release candidate branch or in `master` serving as the basis of a hotfix.
+Sometimes it is necessary to release a newer patch of an older version of React CM UI. This often is required when fixing bugs in a release or hotfix branch of the HC back-office client application, whenever a newer React CM UI version has been published than the one referenced by the HC in said release or hotfix branch..
 
-Example: the hotfix or release candidate is using React CM UI `6.1.0` but there is also a React CM UI `6.2.0` (or `7.0.0`, etc.).  But we need to fix a blocking issue in `6.1.x`, i.e. we require a `6.1.1`.
+Example: the hotfix or release candidate is using React CM UI `6.1.0` but there is now also a React CM UI `6.2.0` (or `7.0.0`, etc.).  But we need to fix a blocking issue in `6.1.x`, i.e. we require a `6.1.1`.
 
 This is a somewhat odd procedure, and the existing git flow automation won't do the right thing, so here are the manual steps.
 
