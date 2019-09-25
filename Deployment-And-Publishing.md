@@ -1,3 +1,6 @@
+* [Setting up Git Flow](#Setup)
+* [Step-by-Step instructions for a regular release](#Step-by-Step)
+
 # Setup
 1. `git flow init`
 2. Which branch should be used for bringing forth production releases? `master`
