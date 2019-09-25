@@ -56,11 +56,11 @@ This is a somewhat odd procedure, and the existing git flow automation won't do 
 
     `git checkout -b hotfix/6.1.1 6.1.0`
 
-2. Do all of the code fixes, and also bump the version in `package.json` and update `CHANGELOG.md` in this branch.  Important note for the Changelog: we want to keep it chronological.  So, eventually when we merge back to `dev`, we will want the entry for version `6.1.1` on the top (_above_ a higher version that was released earlier, e.g. 6.2.0).
+2. Do all of the code fixes, and also bump the version in `package.json` and update `CHANGELOG.md` in this branch.  Important note for the Changelog: we want to keep it chronological.  So, eventually when we merge back to `dev`, we will want the entry for version `6.1.1` on the top (_above_ a higher version that was released earlier, e.g. `6.2.0`).
 
-3. Do `npm publish --tag [some tag name]` to publish this version of React CM UI.   `[some tag name]` should be some "kebab-case" identifier that is terse but describes the reason for the patch, e.g. `date-picker-hotfix`.  It is important to include an npm tag so that this publish does not move the `latest` tag.  Moving `latest` is the default behavior, but we don't want that in this case; we want `latest` to continue pointing to the highest numbered version, latest and greatest, e.g. 6.2.0 or whatever.  Note that the post-publish git commands may fail; that's okay (because we might not have merged things or be completely up-to-date in `dev` and `master` but as long as the `npm publish` itself succeeds, all is good,
+3. Do `npm publish --tag [some tag name]` to publish this version of React CM UI.   `[some tag name]` should be some "kebab-case" identifier that is terse but describes the reason for the patch, e.g. `date-picker-hotfix`.  It is important to include an npm tag so that this publish does not move the `latest` tag.  Moving `latest` is the default behavior, but we don't want that in this case; we want `latest` to continue pointing to the highest numbered version, latest and greatest, e.g. 6.2.0 or whatever.  Note that the post-publish git commands (pushing `dev` and `master` branches) may fail (because we might not have merged things or be completely up-to-date in `dev` and `master`); that's okay--as long as the `npm publish` step itself succeeds, all is good.
 
-4. Manually create and push a Git tag from the latest commit in the hotfix branch (very important, in case we have the pleasure of doing this again, e.g. we need 6.1.2!)
+4. Manually create and push a Git tag from the latest commit in the hotfix branch (very important, in case we have the pleasure of doing this again, e.g. we need `6.1.2`!)
 
     `git tag -a 6.1.1 -m "Tag version 6.1.1"`<br />
     `git push origin 6.1.1`
