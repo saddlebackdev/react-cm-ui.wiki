@@ -64,7 +64,7 @@ This is a somewhat odd procedure, and the existing git flow automation won't do 
 
 3. Do `npm publish --tag [some tag name]` to publish this version of React CM UI.   `[some tag name]` should be some "kebab-case" identifier that is terse but describes the reason for the patch, e.g. `date-picker-hotfix`.  It is important to include an npm tag so that this publish does not move the `latest` tag.  Moving `latest` is the default behavior, but we don't want that in this case; we want `latest` to continue pointing to the highest numbered version, latest and greatest, e.g. `6.2.0` or whatever.  Note that the npm post-publish command runs some git commands (pushing `dev` and `master` branches) and this may fail (because we might not have merged things or be completely up-to-date in `dev` and `master`); that's okay.  As long as the `npm publish` step itself succeeds, all is good.
 
-4. Manually create and push a Git tag from the latest commit in the hotfix branch. This is **very important**, in case we have the pleasure of doing this again, e.g. we need `6.1.2`!
+4. _Switch back to the hotfix branch_ and manually create and push a Git tag from the latest commit in the hotfix branch. This is **very important**, in case we have the pleasure of doing this again, e.g. we need `6.1.2`!
 
     `git tag -a 6.1.1 -m "Tag version 6.1.1"`<br />
     `git push origin 6.1.1`
