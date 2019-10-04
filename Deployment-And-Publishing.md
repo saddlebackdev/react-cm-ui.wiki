@@ -69,6 +69,6 @@ This is a somewhat odd procedure, and the existing git flow automation won't do 
     `git tag -a 6.1.1 -m "Tag version 6.1.1"`<br />
     `git push origin 6.1.1`
 
-5. Now merge changes from the hotfix branch into `dev`.  This can be done with a lcoal merge, or a PR, or however you like.  Be on lookout for conflicts!  Some, like `package.json` version and `CHANGELOG.md` are expected and obvious, but of course the actual code could conflict too!
+5. Now merge changes from the hotfix branch into `dev`.  This can be done with a local merge, or a PR, or however you like.  Be on lookout for conflicts!  Some, like `package.json` version and `CHANGELOG.md` are expected and obvious, but of course the actual code could conflict too!
 
 6. At this point, we can delete the hotfix branch.  And we should do another regular release from `dev` branch (i.e. let's also produce a `6.2.1` that has all the goodness from `6.2.0` plus our new bug fix).
