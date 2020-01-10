@@ -22,4 +22,3 @@ Use this table to figure out a release's version number. Our commits should be p
 |feat:        |`minor`  |A non breaking new feature or non breaking feature added to an existing component.  |0.1.0   |
 |enhance:     |`minor`  |An Enhancement that doesn't introduce new features.                    |0.1.0   |
 |fix:         |`patch`  |A bug fix.                                                             |0.0.1   |
-|doc:              |`patch`  |Updated documentation.                                                 |0.0.1   |
