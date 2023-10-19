@@ -77,16 +77,16 @@ This is a somewhat odd procedure, and the existing git flow automation won't do 
 
 1. Create a new hotfix branch from the tag of the version we wish to base things on.  Using our example of hot-fixing a `6.1.1` from `6.1.0` when latest is say `6.2.0`, do this:
 
-    `git checkout -b hotfix/6.1.1 6.1.0`
+    **`git checkout -b hotfix/6.1.1 6.1.0`**
 
 2. Do all of the code fixes, and also bump the version in `package.json` and update `CHANGELOG.md` in this branch.  Important note for the Changelog: we want to keep it chronological.  So, eventually when we merge back to `dev`, we will want the entry for version `6.1.1` on the top (_above_ a higher version that was released earlier, e.g. `6.2.0`).
 
-3. Do `npm publish --tag [some tag name]` to publish this version of React CM UI.   `[some tag name]` should be some "kebab-case" identifier that is terse but describes the reason for the patch, e.g. `date-picker-hotfix`.  It is important to include an npm tag so that this publish does not move the `latest` tag.  Moving `latest` is the default behavior, but we don't want that in this case; we want `latest` to continue pointing to the highest numbered version, latest and greatest, e.g. `6.2.0` or whatever.  Note that the npm post-publish command runs some git commands (pushing `dev` and `master` branches) and this may fail (because we might not have merged things or be completely up-to-date in `dev` and `master`); that's okay.  As long as the `npm publish` step itself succeeds, all is good.
+3. Do **`npm publish --tag [some tag name]`** to publish this version of React CM UI.   `[some tag name]` should be some "kebab-case" identifier that is terse but describes the reason for the patch, e.g. `date-picker-hotfix`.  It is important to include an npm tag so that this publish does not move the `latest` tag.  Moving `latest` is the default behavior, but we don't want that in this case; we want `latest` to continue pointing to the highest numbered version, latest and greatest, e.g. `6.2.0` or whatever.  Note that the npm post-publish command runs some git commands (pushing `dev` and `master` branches) and this may fail (because we might not have merged things or be completely up-to-date in `dev` and `master`); that's okay.  As long as the `npm publish` step itself succeeds, all is good.
 
 4. _Switch back to the hotfix branch_ and manually create and push a Git tag from the latest commit in the hotfix branch. This is **very important**, in case we have the pleasure of doing this again, e.g. we need `6.1.2`!
 
-    `git tag -a 6.1.1 -m "Tag version 6.1.1"`<br />
-    `git push origin 6.1.1`
+    **`git tag -a 6.1.1 -m "Tag version 6.1.1"`**<br />
+    **`git push origin 6.1.1`**
 
 5. Now merge changes from the hotfix branch into `dev`.  This can be done with a local merge, or a PR, or however you like.  Be on lookout for conflicts!  Some, like `package.json` version and `CHANGELOG.md` are expected and obvious, but of course the actual code could conflict too!
 
